@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menuja | Shije</title>
+    <link rel="stylesheet" href="menu.css">
+    <script src="Menu.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h2>Shije<span>.</span></h2>
+
+    <nav>
+        <a href="index.html">Ballina</a>
+        <a href="menu.html" class="active">Menuja</a>
+        <a href="login.html">Kyçu</a>
+    </nav>
+
+    <button class="cart-button" id="openCart">
+        🛒 Shporta (<span id="cartCount">0</span>)
+    </button>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p class="subtitle">SHIJE PËR ÇDO MOMENT</p>
+        <h1>Ushqimi yt i preferuar,<br>
+            <span>vetëm një klik larg.</span>
+        </h1>
+
+        <p>
+            Zgjedh nga menuja jonë dhe porosit ushqimin
+            tënd të preferuar online.
+        </p>
+
+        <a href="#menu" class="hero-button">Shiko menynë →</a>
+    </div>
+
+    <div class="hero-image">
+        🍕
+    </div>
+</section>
+
+<section class="menu-section" id="menu">
+
+    <div class="section-title">
+        <div>
+            <p class="subtitle">ZGJEDH TË PREFERUARËN</p>
+            <h2>Menuja jonë</h2>
+            <p>Shije të veçanta për ty.</p>
+        </div>
+
+        <input type="text" id="searchInput"
+               placeholder="Kërko ushqim...">
+    </div>
+
+    <div class="categories">
+        <button class="active" data-category="Të gjitha">Të gjitha</button>
+        <button data-category="Pizza">🍕 Pizza</button>
+        <button data-category="Burger">🍔 Burger</button>
+        <button data-category="Pasta">🍝 Pasta</button>
+        <button data-category="Sallata">🥗 Sallata</button>
+        <button data-category="Ëmbëlsira">🍰 Ëmbëlsira</button>
+    </div>
+
+    <div class="food-grid" id="foodGrid"></div>
+
+    <p id="emptyMessage" hidden>Nuk u gjet asnjë ushqim.</p>
+
+</section>
+
+<!-- SHPORTA -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart" id="cart">
+
+    <div class="cart-header">
+        <h2>🛒 Shporta ime</h2>
+        <button id="closeCart">×</button>
+    </div>
+
+    <div id="cartItems">
+        <p class="empty-cart">Shporta është e zbrazët.</p>
+    </div>
+
+    <div class="cart-bottom">
+        <div class="total">
+            <span>Totali:</span>
+            <strong id="totalPrice">0.00 €</strong>
+        </div>
+
+        <button id="checkoutButton" disabled>
+            Vazhdo me porosinë
+        </button>
+    </div>
+
+</aside>
+
+<footer>
+    <h2>Shije<span>.</span></h2>
+    <p>Shije të mira, porosi të lehta.</p>
+    <small>© 2026 Shije. Të gjitha të drejtat e rezervuara.</small>
+</footer>
+
+<script src="menu.js"></script>
+
+</body>
+</html>
