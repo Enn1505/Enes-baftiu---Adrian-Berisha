@@ -18,8 +18,9 @@ body {
 /* HEADER */
 
 header {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: 1fr auto auto;
+    column-gap: 0;
     align-items: center;
     padding: 20px 40px;
     background-color: white;
@@ -37,12 +38,14 @@ footer h2 span {
 nav {
     display: flex;
     gap: 25px;
+    justify-content: flex-end;
+    margin-right: 12px;
 }
 
 nav a {
     text-decoration: none;
     color: #202124;
-    font-weight: bold;
+    font-weight: normal;
 }
 
 nav a:hover,

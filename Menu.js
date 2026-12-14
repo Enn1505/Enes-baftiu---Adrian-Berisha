@@ -89,7 +89,7 @@ const products = [
         category: "Burger",
         description: "Mish viçi, cheddar, qepë dhe BBQ.",
         price: 6.00,
-        image: "https://images.unsplash.com/photo-1553979459-d2229ba7433a?w=800"
+        image: "Imazhet/burger.png"
     },
 
    
