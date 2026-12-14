@@ -1,3 +1,9 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202124;
+}
+
 .register-section {
     background-color: #fff8f1;
     padding: 60px;

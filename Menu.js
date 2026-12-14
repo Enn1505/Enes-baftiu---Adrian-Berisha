@@ -50,7 +50,7 @@ const products = [
         image: "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?w=800"
     },
 
-    // BURGER
+    
     {
         id: 7,
         name: "Classic Burger",
@@ -293,7 +293,6 @@ function displayProducts() {
 }
 
 
-// KLIKIMI I KATEGORIVE
 
 categoryButtons.forEach(button => {
 
@@ -314,12 +313,10 @@ categoryButtons.forEach(button => {
 });
 
 
-// KËRKIMI
 
 searchInput.addEventListener("input", displayProducts);
 
 
-// SHTIMI NË SHPORTË
 
 function addToCart(id) {
 
